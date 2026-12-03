@@ -52,7 +52,7 @@ const elementsQuizData = [
   "q": "The element shown is:",
   "image": "img/el_ginger_starch.png",
   "opts": [
-   "Sac-shaped (staminaceous) starch granules",
+   "Sac-shaped starch granules",
    "Compound starch granules with a central cleft hilum",
    "Simple starch granules with a slit-shaped hilum",
    "Large clusters of calcium oxalate"
@@ -561,7 +561,7 @@ const tsQuizData = [
   "image": "img/ts_liq_stolon.png",
   "opts": [
    "Phelloderm",
-   "Phloem fibres (crystal sheath)",
+   "Phloem fibres",
    "Ca oxalate crystals",
    "Pith"
   ],
@@ -572,7 +572,7 @@ const tsQuizData = [
   "q": "Structure number 3 is:",
   "image": "img/ts_ginger_diagram.png",
   "opts": [
-   "Endodermis, a ring of small vascular bundles",
+   "Endodermis",
    "Stele",
    "Cortex",
    "Oleoresin cell"
@@ -597,7 +597,7 @@ const tsQuizData = [
   "image": "img/ts_liq_stolon.png",
   "opts": [
    "Ca oxalate crystals",
-   "Phloem fibres (crystal sheath)",
+   "Phloem fibres",
    "Xylem fibres",
    "Pericyclic fibres"
   ],
@@ -656,9 +656,9 @@ const tsQuizData = [
   "q": "The vascular bundle type in the star spots is:",
   "image": "img/ts_rhubarb.png",
   "opts": [
-   "Amphivasal (central phloem surrounded by xylem)",
+   "Amphivasal",
    "Collateral",
-   "Amphicribal (central xylem surrounded by phloem)",
+   "Amphicribal",
    "Radial"
   ],
   "correct": 0,
@@ -848,7 +848,7 @@ const tsQuizData = [
   "q": "Structure number 5 is:",
   "image": "img/ts_liq_stolon.png",
   "opts": [
-   "Phloem fibres (crystal sheath)",
+   "Phloem fibres",
    "Medullary rays",
    "Pericyclic fibres",
    "Ca oxalate crystals"
