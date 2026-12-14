@@ -2,7 +2,7 @@ let activeQuestionSet = [];
 let currentRoundQuestions = [];
 let currentIndex = 0;
 let currentRound = 1;
-let isEssayMode = false;
+let isEssayMode = true;   // Essay (curtain) mode is ON by default
 
 // دالة خلط المصفوفات عشوائياً
 function shuffleArray(array) {
@@ -28,6 +28,7 @@ function startQuizMode(mode) {
 
     currentRound = 1;
     prepareRound(activeQuestionSet);
+    applyModeUI();
 
     navigateToScreen('quiz-screen');
     updateQuizUI();
@@ -78,9 +79,8 @@ function prepareRound(questionsArray) {
     currentIndex = 0;
 }
 
-// تبديل وضع الأسئلة المقالية (الستارة)
-function toggleStudyMode() {
-    isEssayMode = !isEssayMode;
+// تحديث شكل زر ومؤشر الوضع حسب الوضع الحالي
+function applyModeUI() {
     const modeBadge = document.getElementById('mode-badge');
     const modeBtn = document.getElementById('study-mode-toggle');
 
@@ -94,7 +94,12 @@ function toggleStudyMode() {
         modeBtn.style.color = isEssayMode ? "#58CC02" : "#777";
         modeBtn.style.borderColor = isEssayMode ? "#58CC02" : "var(--border-color)";
     }
+}
 
+// تبديل وضع الأسئلة المقالية (الستارة)
+function toggleStudyMode() {
+    isEssayMode = !isEssayMode;
+    applyModeUI();
     loadQuestion();
 }
 
@@ -315,4 +320,5 @@ function triggerCamouflageFlash() {
 
 window.addEventListener('DOMContentLoaded', () => {
     history.replaceState({ screen: 'home-screen' }, '', '');
+    applyModeUI();
 });
